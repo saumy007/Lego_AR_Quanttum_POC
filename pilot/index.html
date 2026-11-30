@@ -7,12 +7,26 @@
     <title>Kuantum Briqs pilot</title>
     <style>
       html, body { margin: 0; height: 100%; background: #111; color: #eee; font-family: system-ui, sans-serif; }
-      #stage { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
+      /* 100dvh = the visible height, so the shutter button is not hidden behind Safari's bottom bar. */
+      #stage { position: relative; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; }
       /* The video and the overlay canvas sit on top of each other. */
       video, canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
       #hud { position: absolute; top: 8px; left: 8px; font: 12px monospace; background: rgba(0,0,0,.55); padding: 4px 8px; border-radius: 6px; }
       #start { position: absolute; inset: 0; margin: auto; width: 220px; height: 56px; font-size: 18px; border-radius: 12px; border: 0; background: #2f6b2f; color: #fff; }
-      #msg { position: absolute; bottom: 12px; left: 12px; right: 12px; font-size: 13px; color: #ffb4a8; }
+      #msg { position: absolute; bottom: 110px; left: 12px; right: 12px; font-size: 13px; color: #ffb4a8; }
+      /* Round shutter button, bottom centre. */
+      #shot { position: absolute; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+              width: 72px; height: 72px; border-radius: 50%; border: 5px solid #fff; background: rgba(255,255,255,.25); }
+      #shot:active { background: rgba(255,255,255,.7); }
+      #shot:disabled { opacity: .4; }
+      /* Review panel: shows the saved-to-be picture with Save / Discard. */
+      #review { position: absolute; inset: 0; background: #111; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 12px; box-sizing: border-box; }
+      #review[hidden] { display: none; }
+      #reviewImg { flex: 1; min-height: 0; max-width: 100%; object-fit: contain; position: static; width: auto; height: auto; }
+      #review .row { display: flex; gap: 12px; padding-bottom: env(safe-area-inset-bottom); }
+      #review button { height: 52px; padding: 0 24px; font-size: 17px; border-radius: 12px; border: 0; color: #fff; }
+      #saveBtn { background: #2f6b2f; }
+      #discardBtn { background: #555; }
     </style>
   </head>
   <body>
@@ -22,7 +36,15 @@
       <canvas id="overlay"></canvas>
       <div id="hud">idle</div>
       <button id="start">Start camera</button>
+      <button id="shot" hidden aria-label="Take picture"></button>
       <div id="msg"></div>
+      <div id="review" hidden>
+        <img id="reviewImg" alt="captured frame" />
+        <div class="row">
+          <button id="saveBtn">Save to phone</button>
+          <button id="discardBtn">Discard</button>
+        </div>
+      </div>
     </div>
     <script type="module" src="/src/main.ts"></script>
   </body>

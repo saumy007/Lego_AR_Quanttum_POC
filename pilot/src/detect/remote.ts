@@ -21,11 +21,15 @@ export interface DetectResult {
 const SEND_WIDTH = 640; // the model works at 640 px; sending more only costs time
 const scratch = document.createElement("canvas");
 
-export async function detectFrame(video: HTMLVideoElement, conf: number): Promise<DetectResult> {
-  const scale = Math.min(1, SEND_WIDTH / video.videoWidth);
-  scratch.width = Math.round(video.videoWidth * scale);
-  scratch.height = Math.round(video.videoHeight * scale);
-  scratch.getContext("2d")!.drawImage(video, 0, 0, scratch.width, scratch.height);
+// `source` is the live <video>, or a canvas holding a frozen frame (used by the capture button, so the
+// boxes saved with a photo belong to exactly that photo).
+export async function detectFrame(source: HTMLVideoElement | HTMLCanvasElement, conf: number): Promise<DetectResult> {
+  const sw = source instanceof HTMLVideoElement ? source.videoWidth : source.width;
+  const sh = source instanceof HTMLVideoElement ? source.videoHeight : source.height;
+  const scale = Math.min(1, SEND_WIDTH / sw);
+  scratch.width = Math.round(sw * scale);
+  scratch.height = Math.round(sh * scale);
+  scratch.getContext("2d")!.drawImage(source, 0, 0, scratch.width, scratch.height);
   const blob: Blob = await new Promise((resolve, reject) =>
     scratch.toBlob((b) => (b ? resolve(b) : reject(new Error("could not encode frame"))), "image/jpeg", 0.8),
   );

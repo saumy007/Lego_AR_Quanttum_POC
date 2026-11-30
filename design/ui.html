@@ -1,0 +1,208 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Kuantum Briqs UI</title>
+<style>
+@page{size:1500px 1000px;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter","Helvetica Neue",Arial,sans-serif;background:#05080f;color:#f4efe6}
+.page{width:1500px;height:1000px;padding:36px 48px;page-break-after:always;position:relative;overflow:hidden;background:#05080f}
+.page h1{margin:0 0 4px;font-size:26px}.page .sub{color:#8fa0c0;font-size:14px;margin-bottom:22px}
+.row{display:flex;gap:56px;justify-content:center;align-items:flex-start}
+.cap{text-align:center;margin-top:10px;font-size:13px;color:#8fa0c0}.cap b{color:#38e8ff}
+.phone{width:375px;height:812px;border-radius:44px;border:6px solid #1c2540;background:#0b1020;position:relative;overflow:hidden;box-shadow:0 0 40px rgba(56,232,255,.12);flex:none}
+.sb{height:34px;display:flex;justify-content:space-between;align-items:center;padding:6px 26px 0;font-size:13px;font-weight:600;position:relative;z-index:5}
+.notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:90px;height:22px;background:#000;border-radius:12px;z-index:6}
+.pad{padding:0 20px}
+.btn{display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;font-weight:700;font-size:16px}
+.pri{background:linear-gradient(90deg,#38e8ff,#7b8cff);color:#04101c}
+.sec{border:1.5px solid #2a3a66;color:#cfe}
+.dis{background:#1a2342;color:#5d6b92}
+.card{background:#121a33;border:1px solid #1f2b52;border-radius:16px;padding:14px;margin-bottom:12px}
+.tag{font-size:11px;padding:3px 9px;border-radius:20px;font-weight:700}
+.t-ok{background:rgba(56,232,255,.15);color:#38e8ff}.t-soon{background:#1a2342;color:#7482a8}
+.dots i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#38e8ff;margin-right:3px}.dots i.o{background:#2a3a66}
+.chip{display:inline-block;width:34px;height:22px;border-radius:5px;vertical-align:middle;position:relative}
+.blue{background:#2f7bff}.red{background:#ff4457}.green{background:#2ed47a}.yellow{background:#ffd23f}.white{background:#f4f4f4}
+.tabs{position:absolute;bottom:0;left:0;right:0;height:78px;background:#0e1530;border-top:1px solid #1f2b52;display:flex;justify-content:space-around;padding-top:10px;font-size:11px;color:#6c7ba3}
+.tabs div{text-align:center;width:90px}.tabs .on{color:#38e8ff}.tabs span{display:block;font-size:20px;margin-bottom:2px}
+.cam{position:absolute;inset:0;background:radial-gradient(ellipse at 40% 35%,#8a6a4a 0%,#5a4430 55%,#2a1f16 100%)}
+.cam:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(0,0,0,.05) 0 3px,rgba(255,255,255,.03) 3px 7px)}
+.br{position:absolute;border-radius:5px;box-shadow:0 5px 8px rgba(0,0,0,.45),inset 0 -4px 0 rgba(0,0,0,.2)}
+.br:before{content:"";position:absolute;inset:4px;background:radial-gradient(circle,rgba(255,255,255,.35) 3px,transparent 4px) 0 0/16px 16px;opacity:.7}
+.box{position:absolute;border:2px solid #ff3ddb;border-radius:6px;z-index:3}
+.box.ok{border-color:#38e8ff}.box.bad{border-color:#ff5a5a;border-style:dashed}
+.lb{position:absolute;top:-20px;left:-2px;font-size:10px;font-weight:700;background:#ff3ddb;color:#fff;padding:2px 6px;border-radius:5px;white-space:nowrap}
+.ok .lb{background:#38e8ff;color:#04101c}.bad .lb{background:#ff5a5a}
+.top{position:absolute;top:44px;left:16px;right:16px;display:flex;justify-content:space-between;z-index:7;align-items:center}
+.pill{background:rgba(11,16,32,.8);border:1px solid #2a3a66;border-radius:22px;padding:8px 14px;font-size:12px;backdrop-filter:blur(6px)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#0e1530f2;border-radius:26px 26px 0 0;border-top:1px solid #2a3a66;padding:12px 20px 24px;z-index:8}
+.grab{width:42px;height:4px;background:#2a3a66;border-radius:3px;margin:0 auto 12px}
+.ck{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #1a2342;font-size:14px}
+.ck .i{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.good{background:#2ed47a;color:#04101c}.miss{background:#ff5a5a;color:#fff}
+.shutter{width:68px;height:68px;border-radius:50%;border:5px solid #fff;background:rgba(255,255,255,.2)}
+.ctl{width:46px;height:46px;border-radius:50%;background:rgba(11,16,32,.8);border:1px solid #2a3a66;display:flex;align-items:center;justify-content:center;font-size:18px}
+.slider{height:6px;border-radius:3px;background:#2a3a66;position:relative;margin:10px 0}.slider:after{content:"";position:absolute;left:0;width:60%;top:0;bottom:0;background:#38e8ff;border-radius:3px}
+.slider i{position:absolute;left:60%;top:-7px;width:20px;height:20px;border-radius:50%;background:#fff;margin-left:-10px;box-shadow:0 0 10px #38e8ff}
+h2{margin:0;font-size:22px}.mut{color:#8fa0c0;font-size:13px}
+.step{display:flex;gap:10px;font-size:13px;margin:7px 0;color:#d8e0f2}.step b{width:22px;height:22px;border-radius:50%;background:#1f2b52;color:#38e8ff;display:flex;align-items:center;justify-content:center;font-size:12px;flex:none}
+.sw{display:inline-block;width:70px;height:70px;border-radius:14px;margin:0 10px 6px 0}
+@keyframes d{to{stroke-dashoffset:-40}}
+.beam{stroke-dasharray:2 14;stroke-linecap:round;animation:d 1s linear infinite}
+</style></head><body>
+
+<!-- ============ PAGE 0: COVER / DESIGN SYSTEM ============ -->
+<div class="page">
+<h1>Kuantum Briqs – UI design (v0.1, mobile, iPhone 13 mini)</h1>
+<div class="sub">Quantum optics with ordinary bricks and AR. Safe (no real lasers), cheap, scalable. Source: LEGO Kuantum Briqs deck.</div>
+<div class="row" style="gap:40px;align-items:stretch">
+ <div style="width:420px">
+  <div class="card"><h2 style="font-size:17px;margin-bottom:8px">User flow</h2>
+   <div class="step"><b>1</b>Opening page</div>
+   <div class="step"><b>2</b>Choose an experiment</div>
+   <div class="step"><b>3</b>Experiment detail: bricks needed (count and colour), build steps</div>
+   <div class="step"><b>4</b>Brick check: camera detects the bricks, checklist turns green</div>
+   <div class="step"><b>5</b>AR experiment: beam and photons drawn on the real setup</div>
+   <div class="step"><b>6</b>Take a picture, review, save to phone</div>
+   <div class="step"><b>7</b>Error, permission and loading states</div>
+   <div class="step"><b>8</b>Scan bricks: what can I build with my pile?</div>
+  </div>
+  <div class="card"><h2 style="font-size:17px;margin-bottom:8px">Key rule shown in the UI</h2>
+   <span class="chip blue"></span>&nbsp; Blue brick = <b>mirror</b><br><br>
+   <span class="chip red"></span> <span class="chip green"></span> <span class="chip yellow"></span> <span class="chip white"></span>&nbsp; Other colours = source / detector / slit / screen, as the experiment says.</div>
+ </div>
+ <div style="width:420px">
+  <div class="card"><h2 style="font-size:17px;margin-bottom:10px">Colours</h2>
+   <span class="sw" style="background:#0b1020;border:1px solid #2a3a66"></span><span class="sw" style="background:#121a33;border:1px solid #2a3a66"></span><span class="sw" style="background:#38e8ff"></span><span class="sw" style="background:#ff3ddb"></span><span class="sw" style="background:#2ed47a"></span><span class="sw" style="background:#ff5a5a"></span>
+   <div class="mut">Navy #0B1020 · Card #121A33 · Beam cyan #38E8FF · Photon magenta #FF3DDB · Found green #2ED47A · Missing red #FF5A5A</div></div>
+  <div class="card"><h2 style="font-size:17px;margin-bottom:10px">Brick chips</h2>
+   <span class="chip blue"></span> blue&nbsp; <span class="chip red"></span> red&nbsp; <span class="chip green"></span> green&nbsp; <span class="chip yellow"></span> yellow&nbsp; <span class="chip white"></span> white
+   <div class="mut" style="margin-top:8px">Sizes written as 2x2, 2x4. Roles: Source, Mirror, Detector, Slit, Screen.</div></div>
+  <div class="card"><h2 style="font-size:17px;margin-bottom:10px">Components</h2>
+   <div class="btn pri" style="margin-bottom:8px">Primary button</div><div class="btn sec" style="margin-bottom:8px">Secondary button</div><div class="btn dis" style="margin-bottom:8px">Disabled</div>
+   <span class="tag t-ok">Available</span> <span class="tag t-soon">Coming soon</span> &nbsp;<span class="dots"><i></i><i></i><i class="o"></i></span></div>
+ </div>
+ <div style="width:420px"><div class="card"><h2 style="font-size:17px;margin-bottom:8px">Type and rules</h2>
+  <div class="mut" style="line-height:1.7">Font: Inter / system sans. Titles 22-28 px bold, body 14 px, labels 11-12 px.<br>Cards radius 16 px. Tap targets min 48 px.<br>One primary action per screen, bottom, thumb reachable.<br>Reading level: age 12, short sentences.<br>No LEGO logo or trademark: the word is "bricks".<br>Dark is default, light variant later.<br>Camera screens: HUD stays at the edges so the bricks stay visible.</div></div>
+  <div class="card"><h2 style="font-size:17px;margin-bottom:8px">Open items</h2><div class="mut" style="line-height:1.7">Brick counts per experiment are placeholders: confirm the real recipes.<br>Build challenge mode: not in v0.1 (deck's future goal).<br>Teacher dashboard: not designed.</div></div></div>
+</div></div>
+
+<!-- ============ PAGE 1: screens 1-3 ============ -->
+<div class="page"><h1>Screens 1-3: Start, choose, prepare</h1><div class="sub">Opening page → experiment list → experiment detail</div>
+<div class="row">
+
+<div><div class="phone"><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#1b2a5a 0%,#0b1020 60%)"></div>
+ <svg style="position:absolute;left:0;top:90px" width="363" height="300" viewBox="0 0 363 300"><path d="M20 230 L150 230 L230 120 L340 40" stroke="#38e8ff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9" style="filter:drop-shadow(0 0 8px #38e8ff)"/><circle cx="230" cy="120" r="7" fill="#ff3ddb"/><rect x="205" y="130" width="52" height="30" rx="5" fill="#2f7bff"/><circle cx="217" cy="140" r="4" fill="#ffffff55"/><circle cx="238" cy="140" r="4" fill="#ffffff55"/><rect x="10" y="215" width="40" height="30" rx="5" fill="#ff4457"/></svg>
+ <div style="position:absolute;top:430px;left:0;right:0;text-align:center;padding:0 24px"><div style="font-size:34px;font-weight:800;letter-spacing:.5px">Kuantum Briqs</div><div class="mut" style="margin-top:10px;font-size:15px">Bringing quantum optics to your classroom with bricks and AR</div></div>
+ <div style="position:absolute;bottom:40px;left:20px;right:20px"><div class="btn pri">Start</div><div style="text-align:center;margin:16px 0 10px;color:#38e8ff;font-size:14px">How it works</div><div style="text-align:center;font-size:12px;color:#6c7ba3">✓ Safe: no real lasers</div></div>
+</div><div class="cap"><b>1</b> Opening page</div></div>
+
+<div><div class="phone"><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div class="pad"><h2 style="margin:6px 0 14px">Choose an experiment</h2>
+ <div class="card"><div style="display:flex;justify-content:space-between"><b>First beam</b><span class="tag t-ok">Available</span></div><div class="mut" style="margin:4px 0 8px">Source, mirrors and detector</div><span class="dots"><i></i><i class="o"></i><i class="o"></i></span> <span class="mut">&nbsp;4 bricks</span></div>
+ <div class="card"><div style="display:flex;justify-content:space-between"><b>Single photon</b><span class="tag t-ok">Available</span></div><div class="mut" style="margin:4px 0 8px">See one photon at a time</div><span class="dots"><i></i><i></i><i class="o"></i></span> <span class="mut">&nbsp;5 bricks</span></div>
+ <div class="card"><div style="display:flex;justify-content:space-between"><b>Double slit</b><span class="tag t-ok">Available</span></div><div class="mut" style="margin:4px 0 8px">Light acts like a wave</div><span class="dots"><i></i><i></i><i></i></span> <span class="mut">&nbsp;6 bricks</span></div>
+ <div class="card"><div style="display:flex;justify-content:space-between"><b>Adjustable mirror</b><span class="tag t-ok">Available</span></div><div class="mut" style="margin:4px 0 8px">Turn the mirror, move the beam</div><span class="dots"><i></i><i class="o"></i><i class="o"></i></span> <span class="mut">&nbsp;4 bricks</span></div>
+ <div class="card" style="opacity:.5"><div style="display:flex;justify-content:space-between"><b>🔒 Beam splitter</b><span class="tag t-soon">Coming soon</span></div></div>
+ <div class="card" style="opacity:.5"><div style="display:flex;justify-content:space-between"><b>🔒 X-cube · Lenses</b><span class="tag t-soon">Coming soon</span></div></div></div>
+ <div class="tabs"><div class="on"><span>◈</span>Experiments</div><div><span>◎</span>Scan bricks</div><div><span>▣</span>Saved pictures</div></div>
+</div><div class="cap"><b>2</b> Experiment list</div></div>
+
+<div><div class="phone"><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div class="pad"><div style="color:#38e8ff;margin:4px 0 8px;font-size:14px">‹ Back</div><h2>First beam</h2>
+ <div class="mut" style="margin:6px 0 10px">What you will see: a beam leaves the red source, bounces off two blue mirrors and lands on the green detector.</div>
+ <div class="card" style="height:150px;position:relative;padding:0"><svg width="100%" height="150" viewBox="0 0 335 150"><path d="M60 110 H250 V40 H80" stroke="#38e8ff" stroke-width="3" fill="none" stroke-dasharray="3 6"/><rect x="30" y="98" width="30" height="24" rx="4" fill="#ff4457"/><rect x="236" y="104" width="28" height="12" rx="3" fill="#2f7bff"/><rect x="236" y="34" width="28" height="12" rx="3" fill="#2f7bff"/><rect x="50" y="28" width="30" height="24" rx="4" fill="#2ed47a"/></svg></div>
+ <div style="font-weight:700;margin:12px 0 6px">What you need</div>
+ <div class="ck"><span class="chip red"></span><span style="flex:1">1 × 2x4</span><span class="mut">Source</span></div>
+ <div class="ck"><span class="chip blue"></span><span style="flex:1">2 × 2x4</span><span class="mut">Mirror</span></div>
+ <div class="ck"><span class="chip green"></span><span style="flex:1">1 × 2x2</span><span class="mut">Detector</span></div>
+ <div style="font-weight:700;margin:12px 0 4px">Build it</div>
+ <div class="step"><b>1</b>Put the red source on the left.</div><div class="step"><b>2</b>Turn the blue mirrors to face each other.</div><div class="step"><b>3</b>Put the green detector at the end.</div></div>
+ <div style="position:absolute;bottom:22px;left:20px;right:20px"><div class="btn pri">I have my bricks: scan the setup</div></div>
+</div><div class="cap"><b>3</b> Experiment detail</div></div>
+</div></div>
+
+<!-- ============ PAGE 2: screens 4-6 ============ -->
+<div class="page"><h1>Screens 4-6: Detect, see, save</h1><div class="sub">Brick check → AR experiment → picture review</div>
+<div class="row">
+
+<div><div class="phone"><div class="cam"></div>
+ <div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div class="top"><div class="pill">‹ First beam</div><div class="pill">Looking for bricks…</div></div>
+ <div class="br red" style="left:40px;top:300px;width:70px;height:46px"></div><div class="box ok" style="left:36px;top:296px;width:78px;height:54px"><div class="lb">red 2x4 · 0.97</div></div>
+ <div class="br blue" style="left:230px;top:290px;width:66px;height:30px"></div><div class="box ok" style="left:226px;top:286px;width:74px;height:38px"><div class="lb">blue 2x4 · 0.95</div></div>
+ <div class="br blue" style="left:150px;top:150px;width:66px;height:30px"></div><div class="box ok" style="left:146px;top:146px;width:74px;height:38px"><div class="lb">blue 2x4 · 0.93</div></div>
+ <div class="sheet"><div class="grab"></div><b>Bricks needed</b>
+  <div class="ck"><span class="i good">✓</span>Blue 2x4 mirror · 2 of 2 found</div>
+  <div class="ck"><span class="i miss">✕</span>Red 2x4 source · 0 of 1</div>
+  <div class="ck"><span class="i miss">✕</span>Green 2x2 detector · 0 of 1</div>
+  <div class="mut" style="margin:10px 0">Place the missing bricks in view.</div><div class="btn dis">Start AR</div></div>
+</div><div class="cap"><b>4</b> Brick check</div></div>
+
+<div><div class="phone"><div class="cam"></div>
+ <div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div class="top"><div class="pill">‹ &nbsp;First beam</div><div class="pill" style="color:#2ed47a">● Setup recognised</div></div>
+ <div class="br red" style="left:30px;top:480px;width:70px;height:46px"></div><div class="box ok" style="left:26px;top:476px;width:78px;height:54px"><div class="lb">Source</div></div>
+ <div class="br blue" style="left:230px;top:488px;width:66px;height:30px"></div><div class="box ok" style="left:226px;top:484px;width:74px;height:38px"><div class="lb">Mirror</div></div>
+ <div class="br blue" style="left:230px;top:300px;width:66px;height:30px"></div><div class="box ok" style="left:226px;top:296px;width:74px;height:38px"><div class="lb">Mirror</div></div>
+ <div class="br green" style="left:60px;top:290px;width:50px;height:50px"></div><div class="box ok" style="left:56px;top:286px;width:58px;height:58px"><div class="lb">Detector</div></div>
+ <svg style="position:absolute;inset:0;z-index:4" width="363" height="800" viewBox="0 0 363 800"><g fill="none" stroke-linecap="round"><path d="M104 503 H263 V334 M263 300 V315 H114" stroke="#38e8ff" stroke-width="10" opacity=".25" style="filter:blur(5px)"/><path d="M104 503 H263 V330 M263 315 H114" stroke="#38e8ff" stroke-width="4"/><path class="beam" d="M104 503 H263 V330 M263 315 H114" stroke="#ff3ddb" stroke-width="7"/></g><circle cx="190" cy="503" r="6" fill="#ff3ddb"/><circle cx="263" cy="420" r="6" fill="#ff3ddb"/><circle cx="200" cy="315" r="6" fill="#ff3ddb"/></svg>
+ <div class="sheet" style="padding-bottom:20px"><div class="grab"></div>
+  <div style="display:flex;justify-content:space-between;font-size:12px;color:#8fa0c0"><span>Mirror angle</span><span>45°</span></div><div class="slider"><i></i></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px">
+   <div class="ctl">❚❚</div><div class="pill" style="font-size:12px">Beam | <span style="color:#38e8ff">Single photon</span></div><div class="shutter"></div><div class="ctl">ⓘ</div></div></div>
+</div><div class="cap"><b>5</b> AR experiment (main screen)</div></div>
+
+<div><div class="phone"><div style="position:absolute;inset:0;background:#05080f"></div><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div class="pad" style="position:relative"><h2 style="margin:6px 0 12px">Review picture</h2>
+ <div style="position:relative;height:560px;border-radius:16px;overflow:hidden;border:1px solid #2a3a66"><div class="cam" style="position:absolute"></div>
+  <div class="br red" style="left:30px;top:340px;width:70px;height:46px"></div><div class="box" style="left:26px;top:336px;width:78px;height:54px"><div class="lb">lego_2x4 red 0.96</div></div>
+  <div class="br blue" style="left:200px;top:340px;width:66px;height:30px"></div><div class="box" style="left:196px;top:336px;width:74px;height:38px"><div class="lb">lego_2x4 blue 0.94</div></div>
+  <div class="br blue" style="left:200px;top:180px;width:66px;height:30px"></div><div class="box" style="left:196px;top:176px;width:74px;height:38px"><div class="lb">lego_2x4 blue 0.92</div></div>
+  <svg style="position:absolute;inset:0" width="335" height="560"><path d="M100 355 H233 V200" stroke="#38e8ff" stroke-width="4" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/></svg></div>
+ <div class="mut" style="margin:10px 0 0;text-align:center">Saves 2 pictures: with boxes and the clean original.</div></div>
+ <div style="position:absolute;bottom:22px;left:20px;right:20px;display:flex;gap:12px"><div class="btn pri" style="flex:2">Save to phone</div><div class="btn sec" style="flex:1">Discard</div></div>
+</div><div class="cap"><b>6</b> Picture review</div></div>
+</div></div>
+
+<!-- ============ PAGE 3: screens 7 ============ -->
+<div class="page"><h1>Screen 7: Friendly states</h1><div class="sub">Camera permission → model loading → setup not recognised</div>
+<div class="row">
+
+<div><div class="phone"><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div style="position:absolute;top:200px;left:0;right:0;text-align:center;padding:0 30px"><div style="font-size:64px">📷</div><h2 style="margin:18px 0 10px">Let me see your bricks</h2><div class="mut" style="font-size:15px;line-height:1.5">Kuantum Briqs uses the camera to find your bricks. Pictures stay on your phone unless you save them.</div></div>
+ <div style="position:absolute;bottom:40px;left:20px;right:20px"><div class="btn pri">Allow camera</div><div style="text-align:center;margin-top:14px;color:#8fa0c0;font-size:13px">Not now</div></div>
+</div><div class="cap"><b>7a</b> Camera permission</div></div>
+
+<div><div class="phone"><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div style="position:absolute;top:250px;left:0;right:0;text-align:center;padding:0 40px"><svg width="120" height="80" viewBox="0 0 120 80"><path d="M5 60 L45 60 L75 25 L115 10" stroke="#38e8ff" stroke-width="4" fill="none" stroke-dasharray="3 8" stroke-linecap="round" class="beam"/><circle cx="75" cy="25" r="5" fill="#ff3ddb"/></svg><h2 style="margin:16px 0 8px">Warming up the brick finder…</h2><div class="mut">This takes a few seconds.</div>
+ <div style="height:8px;background:#1a2342;border-radius:5px;margin-top:22px"><div style="width:62%;height:100%;border-radius:5px;background:linear-gradient(90deg,#38e8ff,#7b8cff)"></div></div><div class="mut" style="margin-top:8px">62%</div></div>
+</div><div class="cap"><b>7b</b> Model loading</div></div>
+
+<div><div class="phone"><div class="cam"></div><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div class="top"><div class="pill">‹ First beam</div><div class="pill" style="color:#ff9a9a">● Setup not recognised</div></div>
+ <div class="br red" style="left:40px;top:420px;width:70px;height:46px"></div><div class="box ok" style="left:36px;top:416px;width:78px;height:54px"><div class="lb">red 2x4</div></div>
+ <div class="box bad" style="left:200px;top:400px;width:80px;height:50px"><div class="lb">blue mirror?</div></div>
+ <div class="sheet"><div class="grab"></div><div style="font-size:30px">🔍</div><b style="font-size:17px">I can't see the blue mirror</b><div class="mut" style="margin:6px 0 14px">Try more light, or move the phone closer. Check that both blue bricks are on the table.</div><div class="btn pri" style="margin-bottom:10px">Try again</div><div class="btn sec">See the build steps</div></div>
+</div><div class="cap"><b>7c</b> Setup not recognised</div></div>
+</div></div>
+
+<!-- ============ PAGE 4: screen 8 + next ============ -->
+<div class="page"><h1>Screen 8 (optional): Scan bricks</h1><div class="sub">Point the camera at a pile of bricks, count them, and see which experiments you can build</div>
+<div class="row">
+<div><div class="phone"><div class="cam"></div><div class="notch"></div><div class="sb"><span>9:41</span><span>●●● 5G</span></div>
+ <div class="top"><div class="pill">Scan bricks</div><div class="pill">11 found</div></div>
+ <div class="br blue" style="left:30px;top:200px;width:66px;height:30px"></div><div class="box ok" style="left:26px;top:196px;width:74px;height:38px"><div class="lb">blue 2x4</div></div>
+ <div class="br blue" style="left:150px;top:230px;width:66px;height:30px"></div><div class="box ok" style="left:146px;top:226px;width:74px;height:38px"><div class="lb">blue 2x4</div></div>
+ <div class="br red" style="left:240px;top:200px;width:50px;height:50px"></div><div class="box ok" style="left:236px;top:196px;width:58px;height:58px"><div class="lb">red 2x2</div></div>
+ <div class="br green" style="left:60px;top:340px;width:50px;height:50px"></div><div class="box ok" style="left:56px;top:336px;width:58px;height:58px"><div class="lb">green 2x2</div></div>
+ <div class="br yellow" style="left:200px;top:350px;width:66px;height:30px"></div><div class="box ok" style="left:196px;top:346px;width:74px;height:38px"><div class="lb">yellow 2x4</div></div>
+ <div class="sheet"><div class="grab"></div><b>Your bricks</b><div style="margin:8px 0"><span class="chip blue"></span> 4 &nbsp;<span class="chip red"></span> 3 &nbsp;<span class="chip green"></span> 2 &nbsp;<span class="chip yellow"></span> 2</div>
+  <b>You can build</b>
+  <div class="ck"><span class="i good">✓</span>First beam</div><div class="ck"><span class="i good">✓</span>Adjustable mirror</div><div class="ck"><span class="i miss">!</span>Double slit · need 2 more white bricks</div></div>
+</div><div class="cap"><b>8</b> Scan bricks</div></div>
+
+<div style="width:520px;margin-top:20px"><div class="card"><h2 style="font-size:17px;margin-bottom:10px">How the screens connect to the app</h2>
+ <div class="mut" style="line-height:1.8">Screen 4 and 5: camera + the YOLO brick detector (blue = mirror, other colours = source/detector). The server returns boxes; the app turns them into optical parts and draws the beam.<br>Shutter on 5: the capture and save flow already built in the pilot (annotated + clean picture, share sheet "Save Image").<br>Screen 8: uses the same detector, only counting.</div></div>
+ <div class="card"><h2 style="font-size:17px;margin-bottom:10px">Next steps</h2><div class="mut" style="line-height:1.8">1. Confirm brick recipes per experiment.<br>2. Build screens 1-3 as a real web UI in the pilot (TypeScript).<br>3. Connect screen 4 to the detector output.<br>4. Add the ray engine for screen 5 (mirror reflection first).<br>5. Test on the phone with the shutter pictures.</div></div></div>
+</div></div>
+</body></html>
