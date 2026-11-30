@@ -1,0 +1,37 @@
+dataset,source_class,action,target_class,colour,shape,grid,note
+LEGO Detection final.v1i.coco,lego,drop,,,,,parent class with 0 boxes
+LEGO Detection final.v1i.coco,Beige 2x2,keep,beige_brick_2x2,beige,brick,2x2,
+LEGO Detection final.v1i.coco,Blue 1x4,keep,blue_brick_1x4,blue,brick,1x4,
+LEGO Detection final.v1i.coco,Blue 2x4,keep,blue_brick_2x4,blue,brick,2x4,
+LEGO Detection final.v1i.coco,Brown 2x3,keep,brown_brick_2x3,brown,brick,2x3,
+LEGO Detection final.v1i.coco,Brown corner 2x2,keep,brown_corner_2x2,brown,corner,2x2,
+LEGO Detection final.v1i.coco,Dark gray 2x2,keep,darkgray_brick_2x2,darkgray,brick,2x2,
+LEGO Detection final.v1i.coco,Dark gray 2x4,keep,darkgray_brick_2x4,darkgray,brick,2x4,
+LEGO Detection final.v1i.coco,Dark gray 2x6,keep,darkgray_brick_2x6,darkgray,brick,2x6,
+LEGO Detection final.v1i.coco,Glass blue 2x2,keep,blue_glass_2x2,blue,glass,2x2,transparent piece
+LEGO Detection final.v1i.coco,Gray facet 3x3,keep,gray_facet_3x3,gray,facet,3x3,
+LEGO Detection final.v1i.coco,Gray slope 2x4,keep,gray_slope_2x4,gray,slope,2x4,
+LEGO Detection final.v1i.coco,Gray with hole 1x6,keep,gray_holed_1x6,gray,holed,1x6,
+LEGO Detection final.v1i.coco,Gray with hole 2x2,keep,gray_holed_2x2,gray,holed,2x2,only 4 boxes: too few to learn
+LEGO Detection final.v1i.coco,Gray with hole 2x4,keep,gray_holed_2x4,gray,holed,2x4,
+LEGO Detection final.v1i.coco,Gray with hole 2x6,keep,gray_holed_2x6,gray,holed,2x6,
+LEGO Detection final.v1i.coco,Gray with hole 2x8,keep,gray_holed_2x8,gray,holed,2x8,
+LEGO Detection final.v1i.coco,Green 2x2,keep,green_brick_2x2,green,brick,2x2,
+LEGO Detection final.v1i.coco,Green 4x4,keep,green_brick_4x4,green,brick,4x4,
+LEGO Detection final.v1i.coco,Red 1x6,keep,red_brick_1x6,red,brick,1x6,
+LEGO Detection final.v1i.coco,Tire no wheel,keep,black_tire_bare,black,tire_bare,na,colour assumed black; no grid
+LEGO Detection final.v1i.coco,Tire with wheel,keep,black_tire_wheel,black,tire_wheel,na,colour assumed black; no grid
+Lego.v3i.coco,-2x2red-2x4red-2x2blue-2x4blue,drop,,,,,parent class with 0 boxes
+Lego.v3i.coco,2x2blue,keep,blue_brick_2x2,blue,brick,2x2,
+Lego.v3i.coco,2x2red,keep,red_brick_2x2,red,brick,2x2,
+Lego.v3i.coco,2x4blue,keep,blue_brick_2x4,blue,brick,2x4,merges with Detection final Blue 2x4
+Lego.v3i.coco,2x4red,keep,red_brick_2x4,red,brick,2x4,
+Lego Shape.v1-shape.coco,Circle_Brick,shape_only,,,circle,,no colour/grid: not in full-class set
+Lego Shape.v1-shape.coco,Corner_Brick,shape_only,,,corner,,no colour/grid
+Lego Shape.v1-shape.coco,Cylinder_Brick,shape_only,,,cylinder,,no colour/grid
+Lego Shape.v1-shape.coco,Rectangle_Brick,shape_only,,,brick,,no colour/grid
+Lego Shape.v1-shape.coco,Slope_Brick,shape_only,,,slope,,no colour/grid
+Lego Shape.v1-shape.coco,Square_Brick,shape_only,,,brick,,no colour/grid
+Lego Shape.v1-shape.coco,Black_Square_Medium-SRC4,drop,,,,,stray class with 0 boxes
+LEGO Cataloger Piece Detector.v1i.coco,lego_piece,shape_only,,,,,brick-or-not only
+LEGO Cataloger Piece Detector.v1i.coco,lego-pieces,drop,,,,,parent class with 0 boxes

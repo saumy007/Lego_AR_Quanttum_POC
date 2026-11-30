@@ -1,3 +1,19 @@
 node_modules/
 dist/
 .vite/
+
+# Python environment and caches (rebuilt with pip, never committed)
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets, training outputs and downloaded model weights (large, regenerable, licensed elsewhere)
+pilot/lego_images/
+pilot/ml/dataset/
+pilot/ml/dataset_shape/
+pilot/ml/runs/
+pilot/ml/preview/
+pilot/ml/preview_yolo/
+pilot/runs/
+pilot/mobileclip2_b.ts
+*.pt

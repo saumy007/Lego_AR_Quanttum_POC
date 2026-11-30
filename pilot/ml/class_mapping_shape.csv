@@ -1,0 +1,123 @@
+dataset,source_class,action,target_class,colour,status,note
+LEGO Detection final.v1i.coco,lego,drop,,,sure,parent class with 0 boxes
+LEGO Detection final.v1i.coco,Beige 2x2,keep,brick_2x2,beige,sure,
+LEGO Detection final.v1i.coco,Blue 1x4,keep,brick_1x4,blue,sure,
+LEGO Detection final.v1i.coco,Blue 2x4,keep,brick_2x4,blue,sure,
+LEGO Detection final.v1i.coco,Brown 2x3,keep,brick_2x3,brown,sure,
+LEGO Detection final.v1i.coco,Brown corner 2x2,keep,corner_2x2,brown,sure,
+LEGO Detection final.v1i.coco,Dark gray 2x2,keep,brick_2x2,darkgray,sure,
+LEGO Detection final.v1i.coco,Dark gray 2x4,keep,brick_2x4,darkgray,sure,
+LEGO Detection final.v1i.coco,Dark gray 2x6,keep,brick_2x6,darkgray,sure,
+LEGO Detection final.v1i.coco,Glass blue 2x2,keep,glass_2x2,blue,sure,transparent piece
+LEGO Detection final.v1i.coco,Gray facet 3x3,keep,facet_3x3,gray,sure,
+LEGO Detection final.v1i.coco,Gray slope 2x4,keep,slope_2x4,gray,sure,
+LEGO Detection final.v1i.coco,Gray with hole 1x6,keep,holed_1x6,gray,sure,
+LEGO Detection final.v1i.coco,Gray with hole 2x2,keep,holed_2x2,gray,sure,only 4 boxes: too few to learn
+LEGO Detection final.v1i.coco,Gray with hole 2x4,keep,holed_2x4,gray,sure,
+LEGO Detection final.v1i.coco,Gray with hole 2x6,keep,holed_2x6,gray,sure,
+LEGO Detection final.v1i.coco,Gray with hole 2x8,keep,holed_2x8,gray,sure,
+LEGO Detection final.v1i.coco,Green 2x2,keep,brick_2x2,green,sure,
+LEGO Detection final.v1i.coco,Green 4x4,keep,brick_4x4,green,sure,
+LEGO Detection final.v1i.coco,Red 1x6,keep,brick_1x6,red,sure,
+LEGO Detection final.v1i.coco,Tire no wheel,keep,tire_bare,black,sure,colour assumed black; no grid
+LEGO Detection final.v1i.coco,Tire with wheel,keep,tire_wheel,black,sure,colour assumed black; no grid
+Lego.v3i.coco,-2x2red-2x4red-2x2blue-2x4blue,drop,,,sure,parent class with 0 boxes
+Lego.v3i.coco,2x2blue,keep,brick_2x2,blue,sure,
+Lego.v3i.coco,2x2red,keep,brick_2x2,red,sure,
+Lego.v3i.coco,2x4blue,keep,brick_2x4,blue,sure,merges with Detection final Blue 2x4
+Lego.v3i.coco,2x4red,keep,brick_2x4,red,sure,
+legoblokjes_v2.v1i.coco,Brick_1x1,keep,brick_1x1,,sure,colour varies per box; photo has a blue colour cast
+legoblokjes_v2.v1i.coco,Brick_1x2,keep,brick_1x2,,sure,colour varies per box; photo has a blue colour cast
+legoblokjes_v2.v1i.coco,Brick_1x3,keep,brick_1x3,,sure,colour varies per box; photo has a blue colour cast
+legoblokjes_v2.v1i.coco,Brick_1x4,keep,brick_1x4,,sure,colour varies per box; photo has a blue colour cast
+legoblokjes_v2.v1i.coco,Brick_2x2,keep,brick_2x2,,sure,colour varies per box; photo has a blue colour cast
+legoblokjes_v2.v1i.coco,Brick_2x3,keep,brick_2x3,,sure,colour varies per box; photo has a blue colour cast
+legoblokjes_v2.v1i.coco,Brick_2x4,keep,brick_2x4,,sure,colour varies per box; photo has a blue colour cast
+LEGO sorter prelimenary dataset.v11-last-try.coco,11212_3x3_Sheet,keep,plate_3x3,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,2431_1x4_Tile,keep,tile_1x4,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,2456_2x6_Block,keep,brick_2x6,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,26603_2x3_Tile,keep,tile_2x3,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3001_2x4_Block,keep,brick_2x4,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3002_2x3_Block,keep,brick_2x3,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3003_2x2_Block,keep,brick_2x2,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3004_1x2_Brick,keep,brick_1x2,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3005_1x1_Brick,keep,brick_1x1,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3006_2x10_Block,keep,brick_2x10,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3007_2x8_Block,keep,brick_2x8,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3008_1x8_Brick,keep,brick_1x8,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3009_1x6_Brick,keep,brick_1x6,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3010_1x4_Brick,keep,brick_1x4,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3020_2x4_Sheet,keep,plate_2x4,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3021_2x3_Sheet,keep,plate_2x3,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3022_2x2_Sheet,keep,plate_2x2,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3023_1x2_Plate,keep,plate_1x2,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3024_1x1_Plate,keep,plate_1x1,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3030_4x10_Sheet,keep,plate_4x10,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3031_4x4_Sheet,keep,plate_4x4,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3032_4x6_Sheet,keep,plate_4x6,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3034_2x8_Sheet,keep,plate_2x8,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3035_4x8_Sheet,keep,plate_4x8,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3068_2x2_Tile,keep,tile_2x2,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3069_1x2_Tile,keep,tile_1x2,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3070_1x1_Tile,keep,tile_1x1,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3460_1x8_Plate,keep,plate_1x8,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3622_1x3_Brick,keep,brick_1x3,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3623_1x3_Plate,keep,plate_1x3,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3666_1x6_Plate,keep,plate_1x6,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3710_1x4_Plate,keep,plate_1x4,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3795_2x6_Sheet,keep,plate_2x6,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,3832_2x10_Sheet,keep,plate_2x10,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,4162_1x8_Tile,keep,tile_1x8,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,4477_1x10_Plate,keep,plate_1x10,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,6111_1x10_Brick,keep,brick_1x10,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,63864_1x3_Tile,keep,tile_1x3,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,6636_1x6_Tile,keep,tile_1x6,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,87079_2x4_Tile,keep,tile_2x4,,check,type taken from the part-name suffix
+LEGO sorter prelimenary dataset.v11-last-try.coco,LEGO,drop,,,sure,parent class
+LEGO sorter prelimenary dataset.v11-last-try.coco,rest,drop,,,sure,unknown pieces
+DECCv3.v12-23-lego-small.coco,10-1-0,keep,plate_1x10,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,10-2-0,keep,plate_2x10,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,2-1-0,keep,plate_1x2,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,2-1-1,keep,brick_1x2,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,2-2-0,keep,plate_2x2,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,2-2-1,keep,brick_2x2,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,3-2-0,keep,plate_2x3,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,3-2-1,keep,brick_2x3,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,4-1-0,keep,plate_1x4,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,4-1-1,keep,brick_1x4,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,4-2-0,keep,plate_2x4,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,4-2-1,keep,brick_2x4,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,6-1-0,keep,plate_1x6,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,6-1-1,keep,brick_1x6,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,6-2-0,keep,plate_2x6,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,6-2-1,keep,brick_2x6,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,6-4-0,keep,plate_4x6,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,8-1-0,keep,plate_1x8,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,8-1-1,keep,brick_1x8,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,8-2-0,keep,plate_2x8,,check,"meaning of the code read from sample images, not from a legend"
+DECCv3.v12-23-lego-small.coco,4-1-1-arch,keep,arch_1x4,,check,arch brick
+DECCv3.v12-23-lego-small.coco,1-1-circle,keep,round_brick,,check,"round piece; size not certain, so no grid"
+DECCv3.v12-23-lego-small.coco,2-0-circle,keep,round_plate,,check,"round flat piece; size not certain, so no grid"
+Lego detection.v4i.coco,C321,keep,brick_2x3,,check,"code read from sample images, not from a legend"
+Lego detection.v4i.coco,C410,keep,plate_1x4,,check,"code read from sample images, not from a legend"
+Lego detection.v4i.coco,C411,keep,brick_1x4,,check,"code read from sample images, not from a legend"
+Lego detection.v4i.coco,C420,keep,plate_2x4,,check,"code read from sample images, not from a legend"
+Lego detection.v4i.coco,C421,keep,brick_2x4,,check,"code read from sample images, not from a legend"
+Lego detection.v4i.coco,P121,keep,slope_1x2,,check,slope
+Lego detection.v4i.coco,P221,keep,slope_2x2,,check,slope
+Lego detection.v4i.coco,P421,keep,slope_2x4,,check,slope
+Lego detection.v4i.coco,C221,drop,,,unclear,"pictures show round / odd pieces, unclear"
+Lego detection.v4i.coco,H221,drop,,,unclear,special part
+Lego detection.v4i.coco,S111,drop,,,unclear,special part
+Lego detection.v4i.coco,S220,drop,,,unclear,"round plate, size unclear"
+Lego detection.v4i.coco,W212,drop,,,unclear,window frame
+Lego detection.v4i.coco,X121,drop,,,unclear,inverted slope?
+Lego detection.v4i.coco,X221,drop,,,unclear,inverted slope?
+Lego detection.v4i.coco,Z111,drop,,,unclear,3 boxes only
+Lego detection.v4i.coco,C111,drop,,,unclear,"only in valid/test, no train examples"
+Lego detection.v4i.coco,C210,drop,,,unclear,"only in valid/test, no train examples"
+Lego detection.v4i.coco,C211,drop,,,unclear,"only in valid/test, no train examples"
+Lego detection.v4i.coco,C220,drop,,,unclear,"only in valid/test, no train examples"
+Lego detection.v4i.coco,C311,drop,,,unclear,"only in valid/test, no train examples"
+Lego detection.v4i.coco,C320,drop,,,unclear,"only in valid/test, no train examples"
+Lego detection.v4i.coco,S110,drop,,,unclear,"only in valid/test, no train examples"

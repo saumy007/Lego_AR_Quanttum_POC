@@ -12,5 +12,8 @@ export default defineConfig({
     host: true,
     port: 5173,
     strictPort: true,
+    // The page is https; the Python detection server is plain http on the laptop. The browser calls /detect on
+    // the page's own address and Vite forwards it, so there is no mixed-content block and no second certificate.
+    proxy: { "/detect": "http://127.0.0.1:8000" },
   },
 });
